@@ -1,0 +1,43 @@
+# Environment files (only the examples are committed)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info
+.venv/
+wheels/
+
+# Node and Next.js
+node_modules/
+.next/
+out/
+coverage/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+
+# Build output
+build/
+dist/
+
+# Local databases and dumps
+*.sqlite3
+*.sqlite3-journal
+*.dump
+*.sql
+pgdata/
+
+# Uploads, logs and keys
+media/
+logs/
+*.log
+*.log.*
+*.pem
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
