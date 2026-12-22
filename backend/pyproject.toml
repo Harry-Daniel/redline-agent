@@ -1,0 +1,27 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Redline backend: a self-hosted agent for drafting and publishing LinkedIn posts"
+readme = "README.md"
+authors = [
+    { name = "Mawuko Senyo Hayibor" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "django>=6.1",
+    "django-cors-headers>=4.9.0",
+    "djangorestframework>=3.18.0",
+    "psycopg[binary]>=3.3.4",
+    "python-dotenv>=1.2.3",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+backend = "backend:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
