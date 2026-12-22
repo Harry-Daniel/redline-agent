@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme inline {
+  --color-ink-950: #14151a;
+  --color-ink-800: #23252b;
+  --color-paper-100: #ede7d8;
+  --color-pen-600: #3d5a80;
+  --color-redline-500: #b3492b;
+  --color-moss-500: #6b7f5b;
+  --color-amber-500: #c9973a;
+  --color-background: var(--color-ink-950);
+  --color-foreground: var(--color-paper-100);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-source-serif);
+
+  --animate-fade-in: fade-in 0.4s ease-out;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
